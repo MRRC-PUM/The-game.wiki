@@ -1,1 +1,1 @@
-![](https://drive.google.com/open?id=1TQ0e2LSI3V9PsY5OVeDZsFWEYjt14ztIOIaeY4r-Xhs&authuser=0)
+![Okna i przejscia pomiedzy nimi](https://drive.google.com/open?id=0Bxx0Vh5kXYrBYU8zWXFzWUZzSUk&authuser=0)
