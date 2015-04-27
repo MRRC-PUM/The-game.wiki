@@ -4,7 +4,7 @@ Typowa gra w statki na kolejne nudne wyklady albo dlugie korki w komunikacji mie
 
 
 
-# **W skladzie**
+# **W załodze okrętu**
 1. Cieślak Dawid,
 2. Mirkowski Kamil,
 3. Bartosz Raćkowski,
