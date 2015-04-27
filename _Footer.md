@@ -4,4 +4,10 @@ Typowa gra w statki na kolejne nudne wyklady albo dlugie korki w komunikacji mie
 
 
 
-**# Realizacja **
+**# W skladzie **
+1. Cieślak Dawid,
+2. Mirkowski Kamil,
+3. Bartosz Raćkowski,
+4. Bartosz Rybak.
+
+# **Realizacja**
