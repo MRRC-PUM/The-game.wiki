@@ -1,6 +1,10 @@
 # **Gra w statki**
 
-Typowa gra w statki na kolejne nudne wyklady albo dlugie korki w komunikacji miejskiek. Jeśli masz ochote poczuć sie i sprawdzić w roli wilka morskiego sprawdz ja ;) 
+Typowa gra w statki na kolejne nudne wykłady lub też długie korki w komunikacji miejskiej. 
+
+Jeśli masz ochotę poczuć się kapitanem floty i sprawdzić się w roli wilka morskiego... 
+
+Sprawdź ja! ! ! ;) 
 
 
 
@@ -11,8 +15,8 @@ Typowa gra w statki na kolejne nudne wyklady albo dlugie korki w komunikacji mie
 4. Bartosz Rybak.
 
 # **Realizacja**
-1. Cieślak Dawid -- Grafiki i frontend,
-2. Mirkowski Kamil -- Komunikacja poprzez internet,
-3. Bartosz Raćkowski -- Komunikacja poprzez Bluetooth,
-4. Bartosz Rybak -- Logika aplikacji klienckiej.
+1. Cieślak Dawid - Grafika i Frontend,
+2. Mirkowski Kamil - Komunikacja via Internet,
+3. Bartosz Raćkowski - Komunikacja via Bluetooth,
+4. Bartosz Rybak - Logika aplikacji po stronie klienta.
 
