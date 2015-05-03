@@ -1,3 +1,6 @@
-
-![Okna i przejscia pomiedzy nimi](https://drive.google.com/open?id=0Bxx0Vh5kXYrBYU8zWXFzWUZzSUk&authuser=0)
-tu powinna byc grafika ale nie wstawia mi jej nie wime czemu może powinna byc na publicznym serwerze albo gdzies na gicie a ze nei wiem gdzie to narazie sie nie panosze tu.
+![Strona Główna](http://i.imgur.com/lyNujJS.jpg)
+![Strona z łączeniem](http://i.imgur.com/ehOxaDi.jpg)
+![Strona ze statystykami.](http://i.imgur.com/Ar6K4hZ.jpg)
+![Strona z polem gry.](http://i.imgur.com/dJCo09R.jpg)
+![Pole łączenia po bluetooth.](http://i.imgur.com/Rf67dWG.jpg)
+![Pole łączenia po wi-fi.](http://i.imgur.com/dTgQ5nc.jpg)
