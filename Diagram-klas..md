@@ -1,0 +1,1 @@
+# Tak wygląda diagram klas dla naszej aplikacji.
